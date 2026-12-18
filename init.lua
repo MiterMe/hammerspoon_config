@@ -6,15 +6,18 @@ hs.hotkey.bind({}, "f19", function() hyper:enter() end, function() hyper:exit() 
 
 -- Open if not running, otherwise activate
 local apps = {
-  x = "com.anysphere.sand",          -- Grok Bot
-  c = "com.google.Chrome",            -- Chrome
+  f = "com.apple.finder",            -- Finder
   s = "com.apple.Safari",            -- Safari
-  g = "com.mitchellh.ghostty",        -- Ghostty
-  f = "org.mozilla.firefox",
-  a = "com.tencent.xinWeChat",        -- WeChat
-  w = "com.github.wez.wezterm",       -- WezTerm
-  b = "com.bitwarden.desktop",
-  z = "dev.zed.Zed",                  -- Zed
+  c = "com.google.Chrome",           -- Chrome
+  w = "com.tencent.xinWeChat",       -- WeChat
+  t = "com.mitchellh.ghostty",       -- Ghostty
+  d = "com.stablyai.orca",           -- Orca
+  -- g = "com.google.GeminiMacOS",      -- Gemini
+  r = "com.anysphere.sand",          -- Grok Bot
+  e = "com.openai.codex",            -- ChatGPT
+  b = "com.bitwarden.desktop",       -- Bitwarden
+  v = "com.google.antigravity",      -- Antigravity
+  x = "com.todesktop.230313mzl4w4u92", -- Grok Build
 }
 for key, bundle in pairs(apps) do
   hyper:bind({}, key, function()
